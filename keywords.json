@@ -770,7 +770,7 @@
     "intent": "commercial",
     "search_volume_us": 3900,
     "difficulty": "Low-Medium (24)",
-    "status": "pending",
+    "status": "published",
     "post_type": "comparison",
     "reviewed_products": [
       {
@@ -788,7 +788,10 @@
         "affiliate_url": "https://link.amazon/B08awVKHW"
       }
     ],
-    "featured_media_id": 171
+    "featured_media_id": 171,
+    "post_id": 193,
+    "post_url": "https://pawgadgethub.com/litter-robot-4-vs-neakasa-m1-comparison-which-is-better/",
+    "published_at": "2026-11-29T02:45:40.379695"
   },
   {
     "id": 21,
