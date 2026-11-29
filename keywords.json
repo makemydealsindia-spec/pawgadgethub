@@ -801,7 +801,7 @@
     "intent": "commercial",
     "search_volume_us": 2200,
     "difficulty": "Low (21)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -826,7 +826,10 @@
         "affiliate_url": "https://link.amazon/B0iN9Sf1l"
       }
     ],
-    "featured_media_id": 176
+    "featured_media_id": 176,
+    "post_id": 194,
+    "post_url": "https://pawgadgethub.com/best-self-cleaning-litter-box-for-large-cats-over-15-lbs/",
+    "published_at": "2026-11-29T14:36:45.787534"
   },
   {
     "id": 22,
