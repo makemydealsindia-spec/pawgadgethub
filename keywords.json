@@ -839,7 +839,7 @@
     "intent": "commercial",
     "search_volume_us": 1800,
     "difficulty": "Low (19)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -864,7 +864,10 @@
         "affiliate_url": "https://link.amazon/B079yxryg"
       }
     ],
-    "featured_media_id": 175
+    "featured_media_id": 175,
+    "post_id": 196,
+    "post_url": "https://pawgadgethub.com/best-automatic-litter-box-for-small-apartment-odor-control/",
+    "published_at": "2026-11-30T02:51:31.380560"
   },
   {
     "id": 23,
