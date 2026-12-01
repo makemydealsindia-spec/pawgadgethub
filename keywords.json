@@ -915,7 +915,7 @@
     "intent": "informational",
     "search_volume_us": 3100,
     "difficulty": "Very Low (15)",
-    "status": "pending",
+    "status": "published",
     "post_type": "guide",
     "reviewed_products": [
       {
@@ -933,7 +933,10 @@
         "affiliate_url": "https://link.amazon/B079yxryg"
       }
     ],
-    "featured_media_id": 178
+    "featured_media_id": 178,
+    "post_id": 200,
+    "post_url": "https://pawgadgethub.com/litter-robot-4-error-codes-and-troubleshooting-guide/",
+    "published_at": "2026-12-01T03:45:21.844760"
   },
   {
     "id": 25,
