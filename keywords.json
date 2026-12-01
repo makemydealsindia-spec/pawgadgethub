@@ -946,7 +946,7 @@
     "intent": "commercial",
     "search_volume_us": 1700,
     "difficulty": "Very Low (12)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -978,7 +978,10 @@
         "affiliate_url": "https://link.amazon/B0arAtOHB"
       }
     ],
-    "featured_media_id": 180
+    "featured_media_id": 180,
+    "post_id": 202,
+    "post_url": "https://pawgadgethub.com/quietest-cat-water-fountain-for-light-sleepers/",
+    "published_at": "2026-12-01T15:58:50.567901"
   },
   {
     "id": 26,
