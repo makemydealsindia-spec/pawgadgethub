@@ -991,7 +991,7 @@
     "intent": "commercial",
     "search_volume_us": 2200,
     "difficulty": "Low (15)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1016,7 +1016,10 @@
         "affiliate_url": "https://link.amazon/B09nIcm09"
       }
     ],
-    "featured_media_id": 181
+    "featured_media_id": 181,
+    "post_id": 203,
+    "post_url": "https://pawgadgethub.com/best-stainless-steel-cat-water-fountain-to-prevent-chin-acne/",
+    "published_at": "2026-12-02T04:03:35.983946"
   },
   {
     "id": 27,
