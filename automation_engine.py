@@ -414,8 +414,9 @@ Requirements:
      <div style="background:#f8fafc;border-left:4px solid #f59e0b;padding:18px 22px;margin:24px 0;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06);"><strong>Quick Answer: Top Recommendations</strong><p style="margin:8px 0 0;">...</p></div>
    - Styled Comparison Table (columns: Product, Best For, Rating, Approx. Price, Amazon Check) with <thead> and <tbody>. Put `<span class="pgh-badge pgh-badge--top">Top Pick</span>` on the #1 product, `<span class="pgh-badge pgh-badge--value">Best Value</span>` on the best budget pick, and a realistic star rating `<span class="pgh-rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8/5</span>`. Link product names and "Check Price &rarr;" using each product's exact Target Affiliate URL.
    - Detailed Product Review Sections (one <h2> per product from the list above):
-     * Immediately after the <h2>Product Name</h2>, include a rating line (`<p><span class="pgh-badge pgh-badge--top">Editor's Choice</span> <span class="pgh-rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8/5</span></p>` for the #1 pick, or appropriate badge/rating) and if a Product Image URL is provided, embed:
+     * Immediately after the <h2>Product Name</h2>, include a rating line (`<p><span class="pgh-badge pgh-badge--top">Editor's Choice</span> <span class="pgh-rating">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8/5</span></p>` for the #1 pick, or appropriate badge/rating) and ONLY if a Product Image URL is explicitly provided above, embed:
        <div style="text-align:center;margin:20px 0 24px;padding:16px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;"><img src="PRODUCT_IMAGE_URL" alt="Product Name" style="max-height:280px;width:auto;max-width:100%;object-fit:contain;border-radius:8px;" /></div>
+       (NEVER invent or guess m.media-amazon.com or external image URLs if Product Image URL is not provided.)
      * Key Specifications (<ul> bullets with concrete 2026 specs)
      * Why We Love It / Hands-On Impressions (detailed paragraph)
      * The Drawbacks / What Could Be Better (honest E-E-A-T critique)
@@ -496,6 +497,11 @@ def generate_and_post_single(item_id=None, status="publish"):
     post_data["title"] = sanitize_text(post_data.get("title", ""))
     post_data["meta_description"] = sanitize_text(post_data.get("meta_description", ""))
     post_data["content_html"] = sanitize_text(post_data.get("content_html", ""))
+
+    # Strip any hallucinated non-pawgadgethub img tags (e.g. guessed m.media-amazon.com URLs)
+    import re
+    post_data["content_html"] = re.sub(r'<div[^>]*>\s*<img[^>]+src=["\']https?://(?!pawgadgethub\.com)[^"\']+["\'][^>]*>\s*</div>', '', post_data["content_html"], flags=re.IGNORECASE)
+    post_data["content_html"] = re.sub(r'<img[^>]+src=["\']https?://(?!pawgadgethub\.com)[^"\']+["\'][^>]*>', '', post_data["content_html"], flags=re.IGNORECASE)
 
     # Programmatic enforcement: Guarantee user SiteStripe links, product images, and FAQ Schema
     if "reviewed_products" in target_item:
