@@ -1049,7 +1049,7 @@
     "intent": "commercial",
     "search_volume_us": 2600,
     "difficulty": "Low (16)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1077,7 +1077,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/12/petlibro-glacier-fountain.jpg"
       }
     ],
-    "featured_media_id": 182
+    "featured_media_id": 182,
+    "post_id": 284,
+    "post_url": "https://pawgadgethub.com/wireless-battery-operated-cat-water-fountain-no-cord/",
+    "published_at": "2026-12-04T14:58:23.531374"
   },
   {
     "id": 28,
