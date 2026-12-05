@@ -1090,7 +1090,7 @@
     "intent": "informational",
     "search_volume_us": 2900,
     "difficulty": "Very Low (9)",
-    "status": "pending",
+    "status": "published",
     "post_type": "guide",
     "reviewed_products": [
       {
@@ -1118,7 +1118,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/12/pioneer-pet-filters.jpg"
       }
     ],
-    "featured_media_id": 179
+    "featured_media_id": 179,
+    "post_id": 286,
+    "post_url": "https://pawgadgethub.com/how-often-to-clean-and-change-cat-water-fountain-filters/",
+    "published_at": "2026-12-05T14:40:27.848607"
   },
   {
     "id": 29,
