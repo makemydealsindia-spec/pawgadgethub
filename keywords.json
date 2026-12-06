@@ -1131,7 +1131,7 @@
     "intent": "commercial",
     "search_volume_us": 1500,
     "difficulty": "Low (17)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1159,7 +1159,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/12/pioneer-pet-big-max.jpg"
       }
     ],
-    "featured_media_id": 184
+    "featured_media_id": 184,
+    "post_id": 288,
+    "post_url": "https://pawgadgethub.com/best-dog-water-fountain-for-large-dogs-with-heavy-slobber/",
+    "published_at": "2026-12-06T14:39:48.845034"
   },
   {
     "id": 30,
