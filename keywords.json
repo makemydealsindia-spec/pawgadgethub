@@ -1172,7 +1172,7 @@
     "intent": "commercial",
     "search_volume_us": 1100,
     "difficulty": "Very Low (13)",
-    "status": "pending",
+    "status": "published",
     "post_type": "comparison",
     "reviewed_products": [
       {
@@ -1200,7 +1200,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/12/catit-pixi-stainless.jpg"
       }
     ],
-    "featured_media_id": 185
+    "featured_media_id": 185,
+    "post_id": 290,
+    "post_url": "https://pawgadgethub.com/petlibro-vs-catit-water-fountain-comparison/",
+    "published_at": "2026-12-08T14:54:47.902420"
   },
   {
     "id": 31,
