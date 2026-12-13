@@ -1336,7 +1336,7 @@
     "intent": "commercial",
     "search_volume_us": 1200,
     "difficulty": "Low (17)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1364,7 +1364,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/11/petlibro-granary-wifi.jpg"
       }
     ],
-    "featured_media_id": 247
+    "featured_media_id": 247,
+    "post_id": 298,
+    "post_url": "https://pawgadgethub.com/best-automatic-cat-feeder-that-prevents-ants-and-bugs/",
+    "published_at": "2026-12-13T14:57:29.154773"
   },
   {
     "id": 35,
