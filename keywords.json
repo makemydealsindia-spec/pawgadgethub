@@ -1377,7 +1377,7 @@
     "intent": "commercial",
     "search_volume_us": 1500,
     "difficulty": "Low (18)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1405,7 +1405,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/11/petlibro-granary-wifi.jpg"
       }
     ],
-    "featured_media_id": 248
+    "featured_media_id": 248,
+    "post_id": 300,
+    "post_url": "https://pawgadgethub.com/battery-operated-automatic-timed-feeder-for-vacations/",
+    "published_at": "2026-12-14T15:45:56.449405"
   },
   {
     "id": 36,
