@@ -1418,7 +1418,7 @@
     "intent": "commercial",
     "search_volume_us": 1100,
     "difficulty": "Low (15)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1446,7 +1446,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/11/cat-mate-c500-product.png"
       }
     ],
-    "featured_media_id": 249
+    "featured_media_id": 249,
+    "post_id": 302,
+    "post_url": "https://pawgadgethub.com/whisker-fatigue-friendly-automatic-cat-feeder-bowls/",
+    "published_at": "2026-12-15T15:27:49.345610"
   },
   {
     "id": 37,
