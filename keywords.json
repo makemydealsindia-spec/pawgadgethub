@@ -1541,7 +1541,7 @@
     "intent": "commercial",
     "search_volume_us": 1700,
     "difficulty": "Low (22)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1569,7 +1569,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/11/tracki-pro-gps.jpg"
       }
     ],
-    "featured_media_id": 252
+    "featured_media_id": 252,
+    "post_id": 308,
+    "post_url": "https://pawgadgethub.com/best-off-grid-gps-dog-tracking-collar-for-backcountry-hiking/",
+    "published_at": "2026-12-20T18:07:13.036869"
   },
   {
     "id": 40,
