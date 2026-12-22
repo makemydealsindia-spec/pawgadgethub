@@ -1623,7 +1623,7 @@
     "intent": "commercial",
     "search_volume_us": 1300,
     "difficulty": "Low (17)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1651,7 +1651,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/11/apple-airtag-dog-collar.jpg"
       }
     ],
-    "featured_media_id": 254
+    "featured_media_id": 254,
+    "post_id": 312,
+    "post_url": "https://pawgadgethub.com/best-waterproof-pet-tracker-collar-for-swimming-dogs/",
+    "published_at": "2026-12-22T20:08:39.047608"
   },
   {
     "id": 42,
