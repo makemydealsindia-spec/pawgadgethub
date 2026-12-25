@@ -1746,7 +1746,7 @@
     "intent": "commercial",
     "search_volume_us": 1800,
     "difficulty": "Low (23)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1774,7 +1774,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/11/blink-mini-2.jpg"
       }
     ],
-    "featured_media_id": 257
+    "featured_media_id": 257,
+    "post_id": 318,
+    "post_url": "https://pawgadgethub.com/best-pet-camera-with-barking-alert-and-sound-detection/",
+    "published_at": "2026-12-25T19:31:46.878588"
   },
   {
     "id": 45,
