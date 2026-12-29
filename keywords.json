@@ -1910,7 +1910,7 @@
     "intent": "commercial",
     "search_volume_us": 1600,
     "difficulty": "Low (22)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -1938,7 +1938,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/11/wyze-cam-v4-color-night-vision.jpg"
       }
     ],
-    "featured_media_id": 261
+    "featured_media_id": 261,
+    "post_id": 326,
+    "post_url": "https://pawgadgethub.com/best-wireless-battery-powered-pet-camera-no-cord/",
+    "published_at": "2026-12-29T21:02:00.123796"
   },
   {
     "id": 49,
