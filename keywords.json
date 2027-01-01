@@ -2033,7 +2033,7 @@
     "intent": "commercial",
     "search_volume_us": 1900,
     "difficulty": "Low (21)",
-    "status": "pending",
+    "status": "published",
     "post_type": "roundup",
     "reviewed_products": [
       {
@@ -2061,7 +2061,10 @@
         "image_url": "https://pawgadgethub.com/wp-content/uploads/2026/12/petsafe-scoopfree-smart.jpg"
       }
     ],
-    "featured_media_id": 264
+    "featured_media_id": 264,
+    "post_id": 332,
+    "post_url": "https://pawgadgethub.com/best-self-cleaning-litter-box-that-works-with-any-clumping-litter/",
+    "published_at": "2027-01-01T21:07:46.701853"
   },
   {
     "id": 52,
